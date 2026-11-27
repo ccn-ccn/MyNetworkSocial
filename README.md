@@ -51,6 +51,7 @@ Tiered subscriptions with enhanced limits, priority delivery, and platform visib
 | Block    |              |               |              |
 | Stripe   |              |               |              |
 | PayPal   |              |               |              |
+| MyPay    |              |               |              |
 
 ### **💳 Peer-to-Peer NFT (P2P Smart Contract)**
 
