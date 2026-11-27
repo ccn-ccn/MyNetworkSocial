@@ -48,10 +48,10 @@ Tiered subscriptions with enhanced limits, priority delivery, and platform visib
 | Silver   |     $50      |    100 GB     |   10 GB      | 
 | Black    |     $100     |    Unlimited  |   Unlimited  | 
 | Gold     |     $100K    |    Partner    |   Partner    |
-| Block    |              |               |              |
-| Stripe   |              |               |              |
-| PayPal   |              |               |              |
-| MyPay    |              |               |              |
+| Block    |     ----     |    Payment    |   Provider   |
+| Stripe   |     ----     |    Payment    |   Provider   |
+| PayPal   |     ----     |    Payment    |   Provider   |
+| MyPay    |     ----     |    Payment    |   Provider   |
 
 ### **💳 Peer-to-Peer NFT (P2P Smart Contract)**
 
