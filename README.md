@@ -168,7 +168,7 @@ No manual invoicing or off-chain payment processing is required — all compensa
 
 ---
 
-  
+  <!--
 ## **Distribution Model**
 
 ### **Controlled Payout Budget**
@@ -203,7 +203,7 @@ No manual invoicing or off-chain payment processing is required — all compensa
   * All further MYNW rewards freeze 
   * Dynamic Seeder Assignment continues for load balancing
 
-
+-->
 ## **Recommendation Algorithm**
 
 MyNetwork uses a recommendation system engineered to promote genuine discovery and creator monetization. The MyNetwork algorithm represents a shift from engagement-driven to intent-driven content discovery, creating a healthier digital environment while maximizing monetization opportunities. User's recommendations are shaped by their own actions, not network popularity. 
