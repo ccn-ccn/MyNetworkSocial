@@ -218,7 +218,6 @@ MyNetwork uses a recommendation system engineered to promote genuine discovery a
 | Popular   | 10% | Trending content sorted by view count    |
 | Random    | 5%  | Random selection for discovery           |
 
----
 <!--
 ## **Be the First to Shape the Future of Social Media**
 
