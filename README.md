@@ -53,7 +53,7 @@ Tiered subscriptions with enhanced limits, priority delivery, and platform visib
 | Stripe   |     ----     |    Payment    |   Provider   |
 | PayPal   |     ----     |    Payment    |   Provider   |
 | MyPay    |     ----     |    Payment    |   Provider   |
-
+<!--
 ### **💳 Peer-to-Peer NFT (P2P Smart Contract)**
 
 The Peer-to-Peer NFT (P2P Smart Contract) is a peer to peer lending system built directly into the platform. This enables fans, backers, and lenders to provide upfront capital to creators in exchange for a share of their on platform earnings, secured by a smart contract and represented as a NFT.
@@ -167,7 +167,7 @@ No manual invoicing or off-chain payment processing is required — all compensa
 > - All off-chain deliverables should be clearly referenced in the contract metadata and attached agreements.
 
 ---
-
+-->
   <!--
 ## **Distribution Model**
 
